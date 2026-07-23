@@ -2,7 +2,7 @@ package frb.axeron.shared;
 
 public class ShizukuApiConstant {
     public static final int SHIZUKU_SERVER_VERSION = 13;
-    public static final int SHIZUKU_SERVER_PATCH_VERSION = 5;
+    public static final int SHIZUKU_SERVER_PATCH_VERSION = 6;
 
     // binder
     public static final int BINDER_TRANSACTION_transact = 1;
